@@ -197,9 +197,9 @@ This project is licensed under the MIT License.
 
 ## 📧 Contact
 
-**Your Name** - [@yourusername](https://github.com/yourusername)
+**Your Name** - [@theharshitamaurya](https://github.com/theharshitamaurya)
 
-Project Link: [https://github.com/yourusername/Conversational-BI-Analyst](https://github.com/yourusername/Conversational-BI-Analyst)
+Project Link: [https://github.com/theharshitamaurya/Conversational-BI-Analyst](https://github.com/theharshitamaurya/Conversational-BI-Analyst)
 
 ---
 
