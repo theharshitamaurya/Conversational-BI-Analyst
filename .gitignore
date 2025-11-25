@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+venv_bi/
+.env.bak
+.env.local
+
+# Environment & secrets
+.env
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/cache/
+.streamlit/secrets.toml
+
+# Jupyter / data (if any)
+.ipynb_checkpoints/
+*.sqlite3
+*.db
+
+# Logs
+*.log
